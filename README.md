@@ -1,13 +1,14 @@
 # 🌌 Defensive Gravity Model
-### Part 3 of the Basketball Intelligence Suite
+### One of four NBA analytics dashboards (momentum, shot creation, gravity, archetypes)
+
+**Data note:** The method and the dashboard are the deliverable. The named-player figures were produced from an NBA tracking export that is not redistributed and cannot be reproduced from this repository.
+
 
 > **Measuring the invisible force -- quantifying how much defensive attention a player commands without touching the ball.**
 
 ---
 
 ## 📸 Dashboard Preview
-
-![Defensive Gravity Dashboard](demo.gif)
 
 > *Interactive Power BI dashboard -- filter by Player, Team, and Matchup to explore gravity and elasticity across the league.*
 
@@ -69,7 +70,7 @@ The **Defensive Gravity Model** quantifies this off-ball influence using Euclide
 
 ## 🧠 Key Insight
 
-> **LeBron James** and **Kevin Durant** both post high Gravity Scores (10K+ range) but differ significantly in Elasticity -- LeBron maintains near-zero elasticity variance under pressure, while high-volume perimeter shooters show much wider elasticity swings. This confirms that gravity without consistency is a defensive luxury, not a nightmare.
+> In the sample run, **LeBron James** and **Kevin Durant** both showed high Gravity Scores (10K+ range) but differed in Elasticity: LeBron had near-zero elasticity variance under pressure, while high-volume perimeter shooters showed wider swings. That is one sample, not a general finding.
 
 ---
 
@@ -88,7 +89,7 @@ Where:
 
 ## 🚀 How to Use
 
-1. Clone the repo and open the `.pbix` file in Power BI Desktop
+1. The `.pbix` file is not in this repository; rebuild the dashboard in Power BI Desktop with the DAX measures in `DAX`
 2. Use **Player Name**, **Team Name**, and **Matchup** filters to explore any player
 3. The Elasticity chart plots all players league-wide -- use it to find outliers
 4. Select a specific player to isolate their Heat Map, Shot Zone, and Gravity Score
@@ -98,19 +99,18 @@ Where:
 ## 📁 Repository Structure
 
 ```
-Defensive-Gravity/
-├── data/
-│   └── tracking_data_cleaned.csv
-├── notebooks/
-│   └── gravity_model.ipynb
-├── dashboard/
-│   └── DefensiveGravity.pbix
+gravityInfluence/
+├── DAX                # DAX measures
+├── averageShot.py     # Python plotting scripts
+├── gravityMap.py
+├── heatmap.py
+├── shotMap.py
 └── README.md
 ```
 
 ---
 
-## 🔗 Part of the Basketball Intelligence Suite
+## 🔗 The four NBA dashboards
 
 | Part | Project | Focus |
 |---|---|---|
